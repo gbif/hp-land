@@ -26,6 +26,12 @@ iDiv, Puschstraße 4, 04103 Leipzig
 
 #### Registrierung
 
-Den Registrirungslink teilen wir Anfang Dezember in unserem Partnernetzwerk und auf der NFDI4Biodiversity Community-Liste, für die ihr euch [hier eintragen](https://lists.nfdi4biodiversity.org/listinfo/community) könnt, um keine Updates zu verpassen.
+Den Registrirungslink teilen wir Anfang Dezember in unserem Partnernetzwerk und auf der NFDI4Biodiversity Community-Liste, für die ihr euch [hier eintragen](https://lists.nfdi4biodiversity.org/listinfo/community) könnt, um keine Updates zu verpassen. Mitglieder von NFDI4Biodiversity finden den Registrierungslink außerdem [im Eventhub in Confluence](https://kb.gfbio.org/plugins/easyevents/event-hub.action#/eventhub/a857f360-9779-49cc-934e-fa9b6fa73a0b/1)
+
+### Programm ([Download hier][1])
 
 
+<object data="/assets/files/workshop_2027/LAND_sMon_Workshop_2027.pdf" width="1000" height="1000" type='application/pdf'/>
+
+
+[1]:{{ site.url }}/assets/files/workshop_2027/LAND_sMon_Workshop_2027.pdf
