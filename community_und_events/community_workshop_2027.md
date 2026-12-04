@@ -11,7 +11,7 @@ permalink: /community_workshop_2027
 
 ### Ankündigung
 
-Auch 2027 veranstalten wir wieder unseren beliebten Community Workshop zur Datenmobilisierung, zum Kapazitätsaufbau und zur Vernetzung unserer interdisziplinären Biodiversitätsdatengemeinschaft. Wie im letzten Jahr organisieren wir die Veranstaltung gemeinsam mit unseren Kollegen:innen von sMon.Der Workshop richtet sich an datenhaltende Institutionen und Personen aus der Biodiversitätsforschung, Fachgesellschaften, Citizen-Science-Projekten, Behörden und Umweltorganisationen.
+Auch 2027 veranstalten wir wieder unseren beliebten Community Workshop zur Datenmobilisierung, zum Kapazitätsaufbau und zur Vernetzung unserer interdisziplinären Biodiversitätsdatengemeinschaft. Wie im letzten Jahr organisieren wir die Veranstaltung gemeinsam mit unseren Kollegen:innen von sMon. Der Workshop richtet sich an datenhaltende Institutionen und Personen aus der Biodiversitätsforschung, Fachgesellschaften, Citizen-Science-Projekten, Behörden und Umweltorganisationen.
 
 #### Datum
 
